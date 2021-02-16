@@ -16,4 +16,4 @@ In een SPA wordt alle benodigde HTML, JavaScript en CSS code opgeladen met één
 * Google Drive 
 
 ### Wanneer gebruik je geen SPA?
-Een SPA is niet altijd handig om te gebruiken voor als je bijvoorbeeld een page hebt meerdere categorieën of veel content. Bijvoorbeeld een online winkel. 
+Een SPA is niet altijd handig om te gebruiken voor als je een page hebt meerdere categorieën of veel content. Bijvoorbeeld een online winkel. 
